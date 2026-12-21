@@ -1,4 +1,4 @@
-name: Deploy Gestionale Edile — Flor to GitHub Pages
+name: Deploy Gestionale Trasporti — Flor to GitHub Pages
 
 on:
   push:
@@ -30,9 +30,10 @@ jobs:
             base64 -d "$f" > "${f%.b64}"
             rm "$f"
           done < <(find site -type f -name '*.b64' -print0)
+          echo "remaining .b64 files:"
           find site -name '*.b64' | wc -l
           ls -la site
-          file site/opengraph-image.png site/favicon.ico
+          file site/opengraph-image.png
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:
