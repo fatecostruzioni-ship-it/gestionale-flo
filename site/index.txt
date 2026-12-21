@@ -1,15 +1,15 @@
 1:"$Sreact.fragment"
 2:I[9766,[],""]
 3:I[8924,[],""]
-4:I[1546,["769","static/chunks/769-5c4c215a246a2d9a.js","974","static/chunks/app/page-ea500f306a330003.js"],"TrasportiApp"]
+4:I[7994,["769","static/chunks/769-5c4c215a246a2d9a.js","974","static/chunks/app/page-1179cfc3c2f02ecd.js"],"TrasportiApp"]
 5:I[4431,[],"OutletBoundary"]
 7:I[5278,[],"AsyncMetadataOutlet"]
 9:I[4431,[],"ViewportBoundary"]
 b:I[4431,[],"MetadataBoundary"]
 c:"$Sreact.suspense"
 e:I[7150,[],""]
-:HL["/gestionale-flo/_next/static/css/8410fb7e575f80c4.css","style"]
-0:{"P":null,"b":"57MIUi5OXYebJVdst3uaa","p":"/gestionale-flo","c":["",""],"i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/gestionale-flo/_next/static/css/8410fb7e575f80c4.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"it-CH","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"print-sheet","children":[["$","h1",null,{"children":"Pagina non trovata"}],["$","p",null,{"children":"Torna al gestionale e scegli una voce del menu."}],["$","p",null,{"children":["$","a",null,{"href":"/gestionale-flo/","children":"Apri il gestionale"}]}],["$","p",null,{"children":"Flor"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L4",null,{}],null,["$","$L5",null,{"children":["$L6",["$","$L7",null,{"promise":"$@8"}]]}]]}],{},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$L9",null,{"children":"$La"}],null],["$","$Lb",null,{"children":["$","div",null,{"hidden":true,"children":["$","$c",null,{"fallback":null,"children":"$Ld"}]}]}]]}],false]],"m":"$undefined","G":["$e",[]],"s":false,"S":true}
+:HL["/gestionale-flo/_next/static/css/e1299ba5c1bd2071.css","style"]
+0:{"P":null,"b":"-eaR3o0CRF79u2drFXUw-","p":"/gestionale-flo","c":["",""],"i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/gestionale-flo/_next/static/css/e1299ba5c1bd2071.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"it-CH","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"print-sheet","children":[["$","h1",null,{"children":"Pagina non trovata"}],["$","p",null,{"children":"Torna al gestionale e scegli una voce del menu."}],["$","p",null,{"children":["$","a",null,{"href":"/gestionale-flo/","children":"Apri il gestionale"}]}],["$","p",null,{"children":"Flor"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L4",null,{}],null,["$","$L5",null,{"children":["$L6",["$","$L7",null,{"promise":"$@8"}]]}]]}],{},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$L9",null,{"children":"$La"}],null],["$","$Lb",null,{"children":["$","div",null,{"hidden":true,"children":["$","$c",null,{"fallback":null,"children":"$Ld"}]}]}]]}],false]],"m":"$undefined","G":["$e",[]],"s":false,"S":true}
 a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 6:null
 f:I[622,[],"IconMark"]
