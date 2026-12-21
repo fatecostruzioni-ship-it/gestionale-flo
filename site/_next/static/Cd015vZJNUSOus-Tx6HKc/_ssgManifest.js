@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Ffatture\u002F[id]\u002Fstampa","\u002Fofferte\u002F[id]\u002Fstampa"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
